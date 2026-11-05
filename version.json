@@ -1,8 +1,8 @@
 {
-  "version": "1.0.14",
-  "versionCode": 15,
-  "releaseNotes": "Fixes the \"SSL connection could not be established\" error when caching the full map or syncing layers (dropped connections are now retried). Lot Plotter tie points can now be searched offline and on a weak connection (the whole list is saved on the device). Big layers such as Land Cover load much faster offline: Sync layers now also saves a lighter copy used when the map is zoomed out. After updating, open the app online once and wait a minute, then tap Sync layers.",
-  "apkUrl": "https://github.com/rymoj0917/denr-r12-ocm-updates/releases/download/v1.0.14/DENR-R12-OCM-1.0.14.apk",
+  "version": "1.0.15",
+  "versionCode": 16,
+  "releaseNotes": "Added Kalikasan 360.",
+  "apkUrl": "https://github.com/rymoj0917/denr-r12-ocm-updates/releases/download/v1.0.15/DENR-R12-OCM-1.0.15.apk",
   "forceUpdate": false,
 
   "windowsVersion": "1.0.14",
