@@ -1,8 +1,8 @@
 {
-  "version": "1.0.15",
-  "versionCode": 16,
+  "version": "1.0.16",
+  "versionCode": 17,
   "releaseNotes": "Added Kalikasan 360.",
-  "apkUrl": "https://github.com/rymoj0917/denr-r12-ocm-updates/releases/download/v1.0.15/DENR-R12-OCM-1.0.15.apk",
+  "apkUrl": "https://github.com/rymoj0917/denr-r12-ocm-updates/releases/download/v1.0.16/DENR-R12-OCM-1.0.16.apk",
   "forceUpdate": false,
 
   "windowsVersion": "1.0.14",
